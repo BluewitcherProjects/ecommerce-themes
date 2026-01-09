@@ -1,0 +1,97 @@
+{
+    "name": "Starter Theme",
+    "version": "1.0.0",
+    "description": "Premium ecommerce starter theme with modern UI, Tailwind CSS, and Alpine.js",
+    "author": {
+        "name": "Platform",
+        "email": "hello@platform.dev",
+        "url": "https://platform.dev"
+    },
+    "screenshot": "screenshot.png",
+    "supports": [
+        "product",
+        "cart",
+        "checkout",
+        "order"
+    ],
+    "blocks": [
+        "hero-slider",
+        "featured-products",
+        "category-grid",
+        "product-listing",
+        "product-detail",
+        "cart-drawer",
+        "newsletter",
+        "testimonials"
+    ],
+    "regions": {
+        "header": "Header",
+        "hero": "Hero Section",
+        "content": "Main Content",
+        "sidebar": "Sidebar",
+        "footer": "Footer"
+    },
+    "settings": {
+        "primary_color": {
+            "type": "color",
+            "label": "Primary Color",
+            "default": "#3b82f6",
+            "description": "Main brand color used for buttons, links, and accents"
+        },
+        "secondary_color": {
+            "type": "color",
+            "label": "Secondary Color",
+            "default": "#1e40af",
+            "description": "Secondary color for hover states and backgrounds"
+        },
+        "accent_color": {
+            "type": "color",
+            "label": "Accent Color",
+            "default": "#f59e0b",
+            "description": "Accent color for highlights and badges"
+        },
+        "header_style": {
+            "type": "select",
+            "label": "Header Style",
+            "default": "sticky",
+            "options": {
+                "sticky": "Sticky Header",
+                "fixed": "Fixed Header",
+                "static": "Static Header"
+            },
+            "description": "Choose how the header behaves on scroll"
+        },
+        "show_search": {
+            "type": "boolean",
+            "label": "Show Search",
+            "default": true,
+            "checkbox_label": "Show search bar in header"
+        },
+        "show_cart_icon": {
+            "type": "boolean",
+            "label": "Show Cart Icon",
+            "default": true,
+            "checkbox_label": "Show cart icon in header"
+        },
+        "products_per_page": {
+            "type": "number",
+            "label": "Products Per Page",
+            "default": 12,
+            "min": 4,
+            "max": 48,
+            "description": "Number of products to show per page on shop pages"
+        },
+        "footer_text": {
+            "type": "textarea",
+            "label": "Footer Text",
+            "default": "Your trusted online store for quality products.",
+            "description": "Text displayed in the footer section"
+        },
+        "logo_url": {
+            "type": "image",
+            "label": "Logo",
+            "default": "",
+            "description": "Upload your store logo"
+        }
+    }
+}
